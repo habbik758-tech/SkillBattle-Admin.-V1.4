@@ -8,7 +8,6 @@ import {
   UserPlus,
   LogIn,
   User,
-  CheckCircle2,
   Eye,
   EyeOff,
 } from 'lucide-react';
@@ -113,7 +112,7 @@ export const AdminLogin: React.FC<AdminLoginProps> = ({ onAdminAuthenticated }) 
 
         <div className="flex items-center gap-2 text-xs text-slate-400">
           <span className="w-2 h-2 rounded-full bg-emerald-400" aria-hidden="true" />
-          <span>Tournament Operations</span>
+          <span>Admin Command Center</span>
         </div>
       </header>
 
@@ -142,13 +141,6 @@ export const AdminLogin: React.FC<AdminLoginProps> = ({ onAdminAuthenticated }) 
             </div>
           ) : (
             <>
-              {isFreshSetup && authMode === 'signup' && (
-                <div className="mb-4 p-3 rounded-xl bg-cyan-950/35 border border-cyan-800/50 flex items-center gap-2.5 text-xs text-cyan-200">
-                  <CheckCircle2 className="w-4 h-4 text-cyan-400 shrink-0" />
-                  <span>Clean workspace initialized — create your primary administrator account.</span>
-                </div>
-              )}
-
               {/* Show Login / Sign Up switch only during initial unconfigured setup */}
               {isFreshSetup && (
                 <div className="grid grid-cols-2 gap-1 p-1 mb-4 bg-[#060911] border border-slate-800 rounded-xl">
@@ -320,7 +312,7 @@ export const AdminLogin: React.FC<AdminLoginProps> = ({ onAdminAuthenticated }) 
       </main>
 
       <footer className="px-4 py-3.5 border-t border-slate-800/60 text-center text-xs text-slate-500">
-        SkillBattle Operations Console · Role-Verified Admin Access
+        SkillBattle Esports · Tournament Control &amp; Management
       </footer>
     </div>
   );
