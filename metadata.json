@@ -1,0 +1,6 @@
+{
+  "name": "SkillBattle Admin & Tournament Platform",
+  "description": "Production admin panel and tournament management platform for SkillBattle with player management, match operations, result declaration, and withdrawal processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
